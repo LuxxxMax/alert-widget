@@ -1,0 +1,69 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Alert Widget (Hosted)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <audio id="soundOne"></audio>
+  <audio id="soundTwo" loop></audio>
+  <audio id="soundThree"></audio>
+
+  <div id="alertContainer">
+    <div id="alertHolder">
+      <div class="backHolder"></div>
+      <div class="frontHolder">
+        <div class="shapeContainer">
+          <div class="bgColor"></div>
+          <div class="scanlineHolder">
+            <div class="scanlines backScan"></div>
+            <div class="scanlines frontScan"></div>
+          </div>
+          <div class="infoHolder">
+             <div class="topText"><span class="lightWeight">{firstTop}</span><span class="fullWeight">{secondTop}</span></div>
+            <div class="botText">
+              <div class="fillerText">{botText}</div>
+              <div class="botFinal"></div>
+            </div>
+          </div>
+          <div class="hidden">
+            <div class="topText"><span class="lightWeight">{firstTop}</span><span class="fullWeight">{secondTop}</span></div>
+            <div class="botText">{botText}</div>
+          </div>
+          <div class="corner topLeft">
+            <!-- SVG corner pieces (unchanged) -->
+            <svg class="cornerPiece svgblur" viewBox="0 0 119 108">
+              <polygon class="st0" points="117.38,4.28 51.01,4.28 46.73,0 46.73,0 15.47,0 7.39,0 0,7.38 0,15.47 0,75.4 0,75.4 0,75.4 0,75.4 
+                0,75.4 4.28,79.68 4.28,106.31 4.28,106.31 5.71,107.74 5.71,106.31 5.71,106.31 5.71,81.11 5.71,75.4 5.71,36.62 5.71,36.62 
+                5.71,9.75 9.75,5.71 46.73,5.71 46.73,5.71 47.69,5.71 52.44,5.71 117.38,5.71 118.81,5.71 "/>
+            </svg>
+            <svg class="cornerPiece" viewBox="0 0 119 108">
+              <polygon class="st0" points="117.38,4.28 51.01,4.28 46.73,0 46.73,0 15.47,0 7.39,0 0,7.38 0,15.47 0,75.4 0,75.4 0,75.4 0,75.4 
+                0,75.4 4.28,79.68 4.28,106.31 4.28,106.31 5.71,107.74 5.71,106.31 5.71,106.31 5.71,81.11 5.71,75.4 5.71,36.62 5.71,36.62 
+                5.71,9.75 9.75,5.71 46.73,5.71 46.73,5.71 47.69,5.71 52.44,5.71 117.38,5.71 118.81,5.71 "/>
+            </svg>
+          </div>
+          <div class="corner bottomRight">
+            <svg class="cornerPiece svgblur" viewBox="0 0 66 116">
+              <polygon class="st0" points="61.71,56.53 61.71,1.36 61.71,1.36 60.34,0 60.34,1.36 60.34,1.36 60.34,67.82 60.35,67.82 
+                60.35,106.23 56.49,110.09 44.34,110.09 44.34,110.09 41.62,110.09 38.89,110.09 1.36,110.09 0,110.09 1.36,111.45 40.25,111.45 
+                44.34,115.53 44.34,115.53 51.04,115.53 58.75,115.53 60.35,113.94 65.79,108.49 65.79,100.79 65.79,60.61 65.79,60.61 "/>
+            </svg>
+            <svg class="cornerPiece" viewBox="0 0 66 116">
+              <polygon class="st0" points="61.71,56.53 61.71,1.36 61.71,1.36 60.34,0 60.34,1.36 60.34,1.36 60.34,67.82 60.35,67.82 
+                60.35,106.23 56.49,110.09 44.34,110.09 44.34,110.09 41.62,110.09 38.89,110.09 1.36,110.09 0,110.09 1.36,111.45 40.25,111.45 
+                44.34,115.53 44.34,115.53 51.04,115.53 58.75,115.53 60.35,113.94 65.79,108.49 65.79,100.79 65.79,60.61 65.79,60.61 "/>
+            </svg>
+          </div>
+        </div>
+      </div>
+      <div id="alert-user-message">{userMessage}</div>
+    </div>
+  </div>
+
+  <!-- Load script.js from same folder (when hosting on GitHub Pages) -->
+  <script src="script.js"></script>
+</body>
+</html>

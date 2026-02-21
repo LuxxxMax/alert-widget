@@ -1,0 +1,167 @@
+{
+  "fontFamily": {
+    "label": "Font Family",
+    "type": "fontpicker",
+    "value": "Orbitron"
+  },
+  "pauseTime": {
+    "label": "Pause Time -- How long the alert waits before it animates out",
+    "type": "slider",
+    "name": "",
+    "value": 7,
+    "max": 20,
+    "min": 1,
+    "steps": 1
+  },
+  "firstTop": {
+    "label": "Top Text -- First Area",
+    "type": "textfield",
+    "value": "Super Chat //"
+  },
+  "secondTop": {
+    "label": "Top Text -- Second Area",
+    "type": "textfield",
+    "value": "{amount}"
+  },
+  "topFontSize": {
+    "label": "Top Text -- Font Size",
+    "type": "slider",
+    "name": "",
+    "value": "13",
+    "max": 72,
+    "min": 8,
+    "steps": 1
+  },
+  "topFontColor": {
+    "label": "Top Text -- Text Color",
+    "type": "colorpicker",
+    "value": "#FFFFFF"
+  },
+  "botText": {
+    "label": "Bottom Text",
+    "type": "textfield",
+    "value": "{name}"
+  },
+  "bottomFontSize": {
+    "label": "Bottom Text -- Font Size",
+    "type": "slider",
+    "name": "",
+    "value": "24",
+    "max": 72,
+    "min": 8,
+    "steps": 1
+  },
+  "botFontColor": {
+    "label": "Bottom Text -- Text Color",
+    "type": "colorpicker",
+    "value": "#FFFFFF"
+  },
+  "lightWeight": {
+    "label": "First Area of Top Text -- Font Weight",
+    "type": "slider",
+    "name": "",
+    "value": 400,
+    "max": 900,
+    "min": 400,
+    "steps": 100
+  },
+  "fontWeight": {
+    "label": "All Other Font Weight",
+    "type": "slider",
+    "name": "",
+    "value": 900,
+    "max": 900,
+    "min": 400,
+    "steps": 100
+  },
+  "letterSpacing": {
+    "label": "Letter Spacing - Pixels between each letter",
+    "type": "slider",
+    "name": "",
+    "value": "4",
+    "max": 20,
+    "min": 0,
+    "steps": 1
+  },
+  "textTransform": {
+    "label": "Text Transform",
+    "type": "dropdown",
+    "options": {
+      "uppercase": "Uppercase",
+      "none": "Normal"
+    },
+    "value": "uppercase"
+  },
+  "shapeColors": {
+    "label": "Shape Colors -- Color of the corner shapes and scan lines",
+    "type": "colorpicker",
+    "value": "#B60303"
+  },
+  "shapeBackground": {
+    "label": "Background Colors -- Color of background of the main alerts",
+    "type": "colorpicker",
+    "value": "#5D0B0B"
+  },
+  "textShadowColor": {
+    "label": "Text Shadow Colors -- Color of text behind the main alert text",
+    "type": "colorpicker",
+    "value": "#C40000"
+  },
+  "audioVolume": {
+    "label": "Custom Sounds Volume -- Set to 0 to mute custom sounds, and use Streamlabs default instead.",
+    "type": "slider",
+    "name": "",
+    "value": 40,
+    "max": 100,
+    "min": 0,
+    "steps": 1
+  },
+  "soundOne": {
+    "label": "Intro Sound -- Plays when alert appears",
+    "type": "sound-input",
+    "value": "https://uploads.twitchalerts.com/000/070/135/721/InterfaceAlert_SFX_Start.ogg"
+  },
+  "soundTwo": {
+    "label": "Looping Background Sound -- Loops during alert",
+    "type": "sound-input",
+    "value": "https://uploads.twitchalerts.com/000/070/135/721/InterfaceAlert_SFX_MiddleLoop.ogg"
+  },
+  "soundThree": {
+    "label": "Outro Sound -- Plays when alert animates out",
+    "type": "sound-input",
+    "value": "https://uploads.twitchalerts.com/000/070/135/721/InterfaceAlert_SFX_End.ogg"
+  },
+  "messageBg": {
+    "label": "User Message -- Background Color",
+    "type": "colorpicker",
+    "value": "#000000"
+  },
+  "messageBgOpacity": {
+    "label": "User Message -- Background Color Opacity",
+    "type": "slider",
+    "name": "",
+    "value": 60,
+    "max": 100,
+    "min": 0,
+    "steps": 1
+  },
+  "typerColor": {
+    "label": "User Message -- Color box that appears while typing message",
+    "type": "colorpicker",
+    "value": "#D01717"
+  },
+  "targetCurrency": {
+    "label": "Target Currency (for conversion)",
+    "type": "textfield",
+    "value": "EUR"
+  },
+  "showCurrencySymbol": {
+    "label": "Show currency symbol (true/false)",
+    "type": "dropdown",
+    "options": {
+      "true": "Yes",
+      "false": "No"
+    },
+    "value": "true"
+  }
+}
